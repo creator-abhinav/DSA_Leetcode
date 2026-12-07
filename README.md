@@ -23,4 +23,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0191-number-of-1-bits) |
+## Array
+|  |
+| ------- |
+| [1207-unique-number-of-occurrences](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1207-unique-number-of-occurrences) |
+## Hash Table
+|  |
+| ------- |
+| [1207-unique-number-of-occurrences](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1207-unique-number-of-occurrences) |
 <!---LeetCode Topics End-->
