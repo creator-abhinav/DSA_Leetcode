@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/0231-power-of-two) |
+| [1009-complement-of-base-10-integer](https://github.com/creator-abhinav/DSA_Leetcode/tree/master/1009-complement-of-base-10-integer) |
 ## Recursion
 |  |
 | ------- |
